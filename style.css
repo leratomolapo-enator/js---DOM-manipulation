@@ -1,0 +1,82 @@
+ body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: #D3D3D3;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: white;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+
+        #spellArea {
+            background-color: white;
+            border: 3px solid #9f7aea;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px auto;
+            min-height: 100px;
+            max-width: 500px;
+            font-size: 1.5em;
+            font-weight: bold;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            transition: background-color 0.5s ease;
+        }
+
+        button {
+            background-color: #9f7aea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: #805ad5;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        #resetButton {
+            background-color: #fc8181;
+        }
+
+        #resetButton:hover {
+            background-color: #f56565;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 30px auto;
+            max-width: 300px;
+        }
+
+        li {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            color: #553c9a;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: white;
+            margin-top: 40px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
